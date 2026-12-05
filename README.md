@@ -4,7 +4,7 @@ I'm a **Full Stack Software Engineer** specializing in building production-grade
 
 - 🔭 **Currently working on:** Real estate installment management portals, distribution ERP systems, and full-stack SaaS tools
 - 🌱 **Core Focus:** Scalable backend architecture, database optimization, and clean API integrations
-- 💼 **Open to:** Full-time remote or Gulf-based (UAE / Saudi Arabia) Software Engineering roles
+- 💼 **Open to:** Full-time or Gulf-based (UAE / Saudi Arabia) Software Engineering roles
 - 📫 **Reach me at:** [razahafizbilal39@gmail.com](mailto:razahafizbilal39@gmail.com) | [LinkedIn](https://www.linkedin.com/in/bilal-memon-developer)
 
 ---
