@@ -1,6 +1,6 @@
 ### Hi, I'm Bilal Raza 👋
 
-I'm a **Full Stack Software Engineer** specializing in building production-grade web applications, SaaS platforms, and internal enterprise systems. I enjoy working across the full stack—from designing relational database schemas and RESTful APIs to shipping fast, responsive interfaces.
+I'm a **Full Stack Software Engineer** specializing in building production-grade web applications, SaaS platforms, and internal enterprise systems. I enjoy working across the full stack from designing relational database schemas and RESTful APIs to shipping fast, responsive interfaces.
 
 - 🔭 **Currently working on:** Real estate installment management portals, distribution ERP systems, and full-stack SaaS tools
 - 🌱 **Core Focus:** Scalable backend architecture, database optimization, and clean API integrations
